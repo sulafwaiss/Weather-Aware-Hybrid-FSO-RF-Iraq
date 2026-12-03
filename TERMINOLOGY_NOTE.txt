@@ -1,0 +1,21 @@
+TERMINOLOGY NOTE FOR THE MANUSCRIPT
+===========================================
+
+1. Analytical PHY goodput
+   The MATLAB implementation computes the successful-payload PHY proxy as
+   R*(1-BLER). The revised manuscript therefore reports this quantity as
+   "analytical PHY goodput" rather than full retransmission-aware throughput.
+
+2. Conditional delay proxy
+   The MATLAB implementation computes serialization time plus retry-feedback
+   waiting time. The manuscript reports this quantity as a
+   "conditional serialization-and-retry delay proxy" rather than end-to-end
+   latency because propagation, processing, scheduling, queueing, and higher-
+   layer delays are outside the model.
+
+3. Legacy names retained
+   To preserve backward compatibility and exact traceability of archived
+   outputs, legacy variable, column, and file names such as
+   ConditionalLatency_ms and Hybrid_v2_0_BLER_Goodput_Latency.csv are retained.
+   They refer to the delay-proxy quantity above. No numerical results or
+   controller decisions were changed.

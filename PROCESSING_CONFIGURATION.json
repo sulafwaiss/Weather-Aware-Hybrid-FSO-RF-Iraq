@@ -1,0 +1,242 @@
+{
+  "release_candidate": "v1.0.0",
+  "public_release_completed": false,
+  "archival_doi": null,
+  "runtime": "MATLAB R2024a",
+  "study_utc": {
+    "start": "2021-01-01T00:00:00Z",
+    "end": "2025-12-31T23:00:00Z"
+  },
+  "distances_km": [
+    0.5,
+    1,
+    2,
+    3,
+    5
+  ],
+  "stations": [
+    {
+      "site": "Baghdad",
+      "ghcnh_id": "IZI0000ORBI",
+      "latitude": 33.2625,
+      "longitude": 44.2346
+    },
+    {
+      "site": "Basrah",
+      "ghcnh_id": "IZI0000ORMM",
+      "latitude": 30.5491,
+      "longitude": 47.6621
+    },
+    {
+      "site": "Mosul",
+      "ghcnh_id": "IZI0000ORBM",
+      "latitude": 36.3058,
+      "longitude": 43.1474
+    },
+    {
+      "site": "Rutbah",
+      "ghcnh_id": "IZM00040642",
+      "latitude": 33.0333,
+      "longitude": 40.2833
+    }
+  ],
+  "noaa_selector": {
+    "dataset_doi": "10.25921/jp3d-3v19",
+    "station_years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "quantity": "visibility",
+    "retained_quality_codes": [
+      1,
+      4
+    ],
+    "nearest_nominal_utc_hour_max_offset_minutes": 30,
+    "imputation": false,
+    "recorded_manuscript_access_date": "2026-09-12",
+    "original_per_file_download_logs_available": false
+  },
+  "era5_selector": {
+    "dataset": "reanalysis-era5-single-levels",
+    "variable": "total_precipitation",
+    "netcdf_name": "tp",
+    "source_units": "m",
+    "time_resolution": "one hour",
+    "conversion_factor_to_mm_per_hour_numerical_mean": 1000,
+    "spatial_interpolation": "bilinear at station coordinates",
+    "recorded_manuscript_dataset_access_date": "2026-08-29",
+    "netcdf_2025_conversion_timestamp": "2026-09-12T04:27",
+    "original_cds_request_json": null,
+    "original_request_ids": null,
+    "original_requested_grid_or_area": null,
+    "original_download_timestamps": null
+  },
+  "physical_fso": {
+    "lambda_um": 1.55,
+    "Pt_dBm": 15,
+    "divergence_rad": 0.0025,
+    "rxApertureDiameter_m": 0.2,
+    "receiverSensitivity_dBm": -51.25,
+    "receiverBERtarget": 0.001,
+    "receiverRate_bps": 1000000000,
+    "visibilityFactor_5to2": 1.31,
+    "systemLoss_dB": 0,
+    "scintillationLoss_dB": 0,
+    "modelScope": "visibility-only suspended-particle power budget; not final BER/availability",
+    "lowMarginDiagnostic_dB": 10
+  },
+  "physical_rf": {
+    "fc_GHz": 28,
+    "bandwidth_Hz": 100000000,
+    "Pt_dBm": 30,
+    "Gt_dBi": 20,
+    "Gr_dBi": 16.5,
+    "noiseFigure_dB": 8,
+    "frontEndLoss_dB": 2,
+    "thermalNoisePSD_dBm_Hz": -174,
+    "gasGamma_dB_per_km": 0.10541224944920777,
+    "gasGammaSource": "frozen 28-GHz baseline; document ITU-R P.676-13 derivation",
+    "polarization": "horizontal",
+    "pathElevation_deg": 0,
+    "modelScope": "hourly-mean rain diagnostic; not final outage/MCS",
+    "complementaritySNRThreshold_dB": 10,
+    "SNRdiagnostic_dB": [
+      0,
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  "reference_policy": {
+    "fsoUsableMargin_dB": 0,
+    "fsoExitMargin_dB": 10,
+    "fsoReentryMargin_dB": 12,
+    "rfServiceFloorSNR_dB": 10,
+    "reentryConsecutiveHours": 2,
+    "contiguousStep_hours": 1
+  },
+  "selected_policy": {
+    "exit_dB": 6,
+    "reentry_dB": 8,
+    "confirmation_contiguous_hours": 2
+  },
+  "development_grid": {
+    "exit_dB": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "reentry_offset_dB": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "confirmation_hours": [
+      1,
+      2,
+      3
+    ]
+  },
+  "sensitivity_grids": {
+    "reference_exit_dB": [
+      8,
+      10,
+      12
+    ],
+    "reference_reentry_offset_dB": [
+      1,
+      2,
+      4
+    ],
+    "reference_confirmation_hours": [
+      1,
+      2,
+      3
+    ],
+    "rf_mcs_implementation_gap_dB": [
+      1.5,
+      3,
+      4.5
+    ],
+    "added_fso_loss_dB": [
+      0,
+      3,
+      6,
+      10
+    ],
+    "added_rf_loss_dB": [
+      0,
+      3,
+      6
+    ],
+    "visibility_ceiling_km": [
+      10,
+      15,
+      20,
+      30
+    ],
+    "rf_bler_slope_per_dB": [
+      0.8,
+      1.2,
+      1.6
+    ]
+  },
+  "packet_model": {
+    "packet_bytes": 1500,
+    "attempts_max": 4,
+    "feedback_ms": 4,
+    "primary_rf_bler_slope_per_dB": 1.2,
+    "reliability_targets": [
+      0.001,
+      1e-05,
+      1e-06
+    ]
+  },
+  "monte_carlo": {
+    "year": 2024,
+    "sites": [
+      "Baghdad",
+      "Basrah"
+    ],
+    "distance_km": 5,
+    "realizations_per_scenario": 500,
+    "generator": "MT19937 initialized once; inverse-CDF draws",
+    "seed": 20260906,
+    "Cn2": [
+      1e-16,
+      1e-15,
+      5e-15
+    ],
+    "pointing_jitter_urad": [
+      25,
+      100,
+      250
+    ],
+    "rician_K_dB": [
+      10,
+      5,
+      0
+    ]
+  },
+  "one_factor": {
+    "realizations_non_nominal": 500,
+    "nominal_replays": 1,
+    "generator": "counterUniform in CAUSAL_TEMPORAL_ROBUSTNESS_AUDIT.m",
+    "base": 20260926,
+    "realization_offset": "base + (j-1)*6*n"
+  },
+  "weekly_bootstrap": {
+    "replicates": 2000,
+    "calendar_block_hours": 168,
+    "paired_within_site": true,
+    "counter_base": "917531+(b-1)*4096+(s-1)*1024"
+  },
+  "matlab_fresh_rerun_in_current_editing_environment": false
+}

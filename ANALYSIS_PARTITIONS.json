@@ -1,0 +1,103 @@
+[
+  {
+    "analysis": "policy_selection",
+    "years": [
+      2021,
+      2022,
+      2023
+    ],
+    "sites": [
+      "Baghdad",
+      "Basrah"
+    ],
+    "distance_km": [
+      5
+    ],
+    "observed_rows": 46693,
+    "role": "development-only performance, Pareto, knee and endpoint selection"
+  },
+  {
+    "analysis": "holdout_1",
+    "years": [
+      2024
+    ],
+    "sites": [
+      "Baghdad",
+      "Basrah"
+    ],
+    "distance_km": [
+      5
+    ],
+    "observed_rows": 16397,
+    "role": "fixed-policy comparison; also descriptive stochastic stress after selection"
+  },
+  {
+    "analysis": "holdout_2",
+    "years": [
+      2025
+    ],
+    "sites": [
+      "Baghdad",
+      "Basrah"
+    ],
+    "distance_km": [
+      5
+    ],
+    "observed_rows": 16778,
+    "role": "fixed-policy comparison without retuning"
+  },
+  {
+    "analysis": "core_descriptive",
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "sites": [
+      "Baghdad",
+      "Basrah",
+      "Mosul",
+      "Rutbah"
+    ],
+    "distance_km": [
+      0.5,
+      1,
+      2,
+      3,
+      5
+    ],
+    "station_hours_per_distance": 78838,
+    "representative_dynamic_sites": [
+      "Baghdad",
+      "Basrah"
+    ],
+    "role": "descriptive benchmark/sensitivity/replay; no 2024 contribution to policy selection"
+  },
+  {
+    "analysis": "five_year_descriptive",
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "sites": [
+      "Baghdad",
+      "Basrah",
+      "Mosul",
+      "Rutbah"
+    ],
+    "distance_km": [
+      0.5,
+      1,
+      2,
+      3,
+      5
+    ],
+    "station_hours_per_distance": 99149,
+    "primary_5km_Baghdad_Basrah_rows": 79868,
+    "role": "descriptive, not an independent all-years validation"
+  }
+]

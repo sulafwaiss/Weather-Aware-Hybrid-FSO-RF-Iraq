@@ -1,0 +1,44 @@
+SCOPE NOTE FOR THE Q1-STRENGTHENED MANUSCRIPT
+================================================
+
+1. The unified archive covers four Iraqi sites, but only Baghdad and Basrah
+   satisfy the prespecified coverage and temporal-contiguity criteria for
+   representative stateful switching inference. Mosul and Rutbah are retained
+   for descriptive link characterization.
+
+2. The package provides the validated MATLAB analysis implementation,
+   processed inputs, and reproducibility outputs. It reconstructs the 2025
+   physical state from the included NOAA and ERA5 archives and reproduces the
+   distributable 2021--2024 analyses from the supplied processed state.
+
+3. The 2024 and 2025 evaluations are retrospective out-of-development
+   holdouts, not prospective field trials. The pooled 2021--2025 summary is
+   descriptive because 2021--2023 contributed to policy selection.
+
+4. BLER, analytical PHY goodput, packet-outage probability, and the
+   conditional serialization-and-retry delay proxy are analytical comparison
+   metrics, not receiver measurements or carrier-grade availability claims.
+
+5. The original headline results, controller decisions, and thresholds were
+   not changed during the Q1-strengthening revision. New holdout-only causal,
+   one-factor, and block-bootstrap audit outputs were added and are labelled
+   separately from the original nominal analysis.
+
+6. The added policy-endpoint audit replays two policies identified only from
+   the 2021--2023 Pareto table and reports row-wise analytical reliability
+   targets. It reproduces the selected and original holdout metrics before
+   accepting the added comparisons; neither holdout is used for selection.
+
+7. The 5-km RF result is a free-space reference case bounded by the supplied
+   3-dB and 6-dB RF-loss stresses. The package and manuscript do not claim
+   robustness to an urban path-loss exponent of 2.5 or to blockage.
+
+8. Delayed-input replay evaluates decisions made from 0--3 h lagged states
+   against the contemporaneous link state. The first lag hours of each
+   contiguous segment are excluded as warm-up. It is a causal stress test,
+   not a measured telemetry-latency model.
+
+9. The severe one-factor audit separates turbulence, pointing jitter, and RF
+   Rician fading with common deterministic random numbers. The 168-h paired
+   block bootstrap quantifies temporal-cluster uncertainty in observed
+   holdout contributions; neither analysis substitutes for field validation.

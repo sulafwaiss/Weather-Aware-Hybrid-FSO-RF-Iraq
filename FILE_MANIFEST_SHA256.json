@@ -1,0 +1,520 @@
+{
+  "release_candidate": "v1.0.0",
+  "files": [
+    {
+      "path": "01_Code/Core_2021_2024/HYBRID_FSO_RF_DISTANCE_MCS_CONTROLLER_v1_6_1.m",
+      "bytes": 41301,
+      "sha256": "dc46bba0df73b132441194732da2b81f279a45eed46bd2011853c7f18bd558a4"
+    },
+    {
+      "path": "01_Code/Core_2021_2024/HYBRID_FSO_RF_LIMITATION_ROBUSTNESS_v1_9.m",
+      "bytes": 16879,
+      "sha256": "762f22cee14e576bbc307cdf6c0b1f9297d1755e436894934a50c4fd3a58724a"
+    },
+    {
+      "path": "01_Code/Core_2021_2024/HYBRID_FSO_RF_POLICY_BENCHMARK_v1_7.m",
+      "bytes": 36948,
+      "sha256": "5653de746f21550a51e18a02bc54c447b3862ab793cadbb2b8b12c6a73945057"
+    },
+    {
+      "path": "01_Code/Core_2021_2024/HYBRID_FSO_RF_Q1_EXTENSION_v2_0_R2.m",
+      "bytes": 48522,
+      "sha256": "4a25697bdcb7b9fec2f7f5ea6243658d9ac48056d0d33724eebd3c48c36b37f6"
+    },
+    {
+      "path": "01_Code/Core_2021_2024/HYBRID_FSO_RF_ROBUSTNESS_ANALYSIS_v1_8.m",
+      "bytes": 47915,
+      "sha256": "e67ea643f7af254a749e8704c1ffccc64bc38d2caf7c1c417d3bdc8b3fef00df"
+    },
+    {
+      "path": "01_Code/Core_2021_2024/RUN_HYBRID_FSO_RF_Q1_EXTENSION_v2_0_R2.m",
+      "bytes": 1527,
+      "sha256": "45c89b53bad7168e5cfa5be3c928f7093c34f76ade855fdc4ee220bb307b73b6"
+    },
+    {
+      "path": "01_Code/Core_2021_2024/RUN_HYBRID_FSO_RF_ROBUSTNESS_v1_8.m",
+      "bytes": 1602,
+      "sha256": "4d44834d4945dacc2f060cdc13c37099bb411119beec30390407f9ad40508e19"
+    },
+    {
+      "path": "01_Code/Unified_2021_2025/BUILD_2025_PHYSICAL_STATE.m",
+      "bytes": 43782,
+      "sha256": "0caf288023f15ef4e0eba85cbf35f04fb9d4541c034a764a1ccf99d898f93048"
+    },
+    {
+      "path": "01_Code/Unified_2021_2025/CAUSAL_TEMPORAL_ROBUSTNESS_AUDIT.m",
+      "bytes": 17725,
+      "sha256": "f268af2928daed7a7e3671cae6be2883ad65efb024bd5f7d1530309ec6432e09"
+    },
+    {
+      "path": "01_Code/Unified_2021_2025/EVALUATE_2025_FIXED_POLICY.m",
+      "bytes": 21640,
+      "sha256": "8e8b233d7b51baf92ce73aa0ba7a341843d8ad64558253820becd0500f0f7222"
+    },
+    {
+      "path": "01_Code/Unified_2021_2025/POLICY_ENDPOINT_RELIABILITY_AUDIT.m",
+      "bytes": 11256,
+      "sha256": "7e6c2052feecad838f9a7346bda9228f6571ddb3d4496b091f54f33cc79ab458"
+    },
+    {
+      "path": "01_Code/Unified_2021_2025/UNIFIED_2021_2025_ANALYSIS.m",
+      "bytes": 33587,
+      "sha256": "03d34f374fa14d8b1b3ca8f9cf0b2db83ff5d30649a28abf4003227752bff922"
+    },
+    {
+      "path": "01_Code/Unified_2021_2025/VERIFY_2024_FIXED_POLICY.m",
+      "bytes": 21099,
+      "sha256": "64c2a7a87e99301dd94aeb3c0a1af730a44f7f32c4c5d2ecbc4f9112c5627ff7"
+    },
+    {
+      "path": "02_Inputs/.Hybrid_2021_2024_MultiDistance_State.csv.GUZuBa",
+      "bytes": 55050240,
+      "sha256": "1bf55a7e8f8fc30e423ab1e55b2ebd3344adb4be909eab15674a5965b23f1b05"
+    },
+    {
+      "path": "02_Inputs/.Hybrid_2021_2024_MultiDistance_State.csv.i9y7NJ",
+      "bytes": 111411200,
+      "sha256": "d676265c242a5d5e93724c5ec742a3b8b123fb609bc90168b0b905bceabc7abc"
+    },
+    {
+      "path": "02_Inputs/.Hybrid_2021_2024_MultiDistance_State.csv.i9y7NJ.4v3vzf",
+      "bytes": 81788928,
+      "sha256": "cf061f36ab7ae8c1e0f000c7217ecc167371ccc0c2dda68f212a0879cc7c29b9"
+    },
+    {
+      "path": "02_Inputs/.Hybrid_2021_2024_MultiDistance_State.csv.i9y7NJ.4v3vzf.0P3Ple",
+      "bytes": 42205184,
+      "sha256": "7fcbeab9c3a8d57071f101e4b9c4b31b93850d50ec7cda21522d10ffaafa08a9"
+    },
+    {
+      "path": "02_Inputs/.Hybrid_2021_2024_MultiDistance_State.csv.i9y7NJ.53Fw8s",
+      "bytes": 94109696,
+      "sha256": "416d93a53e92412b5f4e61f81ecaad0824d45bf9ff51ce0de7a7b9c854dc9598"
+    },
+    {
+      "path": "02_Inputs/ERA5_Rainfall_2025.zip",
+      "bytes": 3197018,
+      "sha256": "2ac6c2ec54fcede9072d6b6031bfb62320fb1d200e75197c66879c331954f84b"
+    },
+    {
+      "path": "02_Inputs/Hybrid_2021_2024_MultiDistance_State.csv",
+      "bytes": 126404781,
+      "sha256": "2a2bc46941479c6793569a35f146f8fcf1069a298259c3ba968d7ed40f13bffa"
+    },
+    {
+      "path": "02_Inputs/Hybrid_Controller_Config.mat",
+      "bytes": 5490,
+      "sha256": "6315c7fe5e1ba3e203a49362a43ca829bb5acd500c5177bdfe1977e4bd451aa9"
+    },
+    {
+      "path": "02_Inputs/NOAA_GHCNh_2025.zip",
+      "bytes": 840881,
+      "sha256": "146f15eeb5c1f175417dea97e0c25f0731ea4e9430140579aa9542119516a59a"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/.Iraqi_Hourly_FSO_RF_CommonObserved_2021_2024.csv.Fdt6DB",
+      "bytes": 9699328,
+      "sha256": "50c87aaf657b87b8d2924ac31ec6010d83e1d95a37870ae608653ac8f07de543"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Fig_v2_0_Chronological_Holdout2024.png",
+      "bytes": 164256,
+      "sha256": "cbf1eae6d4b9d8479d3b8b15b69e02d7e4ba732f92bfa2b71994f293aa91aa64"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Fig_v2_0_Chronological_Policy_Selection.png",
+      "bytes": 232712,
+      "sha256": "8152e0905b73954bbcbf6bdff753e233b60538d13a55377b8c1f69683e9931f0"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Fig_v2_0_MonteCarlo_BLER_Goodput.png",
+      "bytes": 358395,
+      "sha256": "c1e54682d35620474658d32542af13a4c9239e41a61a8fa69ac968aea715788e"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_8_AddedLoss_Controller_Events.csv",
+      "bytes": 855149,
+      "sha256": "4e37bfbfc867bfc4fe2373f8b0848948da417a8ca2544e8fcd68ab4c48459fff"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_8_Annual_Controller_Events.csv",
+      "bytes": 916332,
+      "sha256": "44975a4a7781da0ef81a1182ea49e1b19dacc686c124fba468dfda5104f80707"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_8_Annual_Robustness.csv",
+      "bytes": 35804,
+      "sha256": "667ae6d47af6659c9569e74b735404b7b44f40860fe4e171e9bc2c5338d07db2"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_8_FSO_AddedLoss_Sensitivity.csv",
+      "bytes": 29872,
+      "sha256": "4261034b1aeeb6f8ba4fdea374fc5da583d69b6501fe7523292db0b92442b49a"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_8_Robustness_Config.mat",
+      "bytes": 7642,
+      "sha256": "5852d7502dcd5eb793e181450da08fb0f57e30e1bdb82c32ace245fdfd278ec7"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_8_Station_Metadata.csv",
+      "bytes": 1226,
+      "sha256": "7b95ff95f988ac237fdd37a024b247633632562c22ca91c2045643f380938165"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_9_ERA5_Gauge_Validation.csv",
+      "bytes": 1069,
+      "sha256": "b575b9c67b5eec377c0a7df51e984c252badba697f1867dd44a5520d4b4ecf9f"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_9_RF_AddedLoss_Sensitivity.csv",
+      "bytes": 1384,
+      "sha256": "655a6f97674b86ac3b3ad76d7322c0c08010b699394cfad8e58ebc124569367e"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v1_9_Visibility_UpperLimit_Sensitivity.csv",
+      "bytes": 1219,
+      "sha256": "39af6839ae7c08784e8eb05e6c53a353f2ef8fb1ba4ec13cc8e6d2fcd5a80b0a"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v2_0_BLER_Goodput_Latency.csv",
+      "bytes": 22415,
+      "sha256": "4bec584f825d64c9a73803cd8d734dc758901dcd69027c29af260b8cd022ca92"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v2_0_Chronological_Development.csv",
+      "bytes": 11865,
+      "sha256": "ffa4b6d24edcfda0b1490bd56f1556ce8fe688eb189d388fc5686a8cb2a6775e"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v2_0_Chronological_Holdout2024.csv",
+      "bytes": 1466,
+      "sha256": "d4528adea441b9368294aee3564d68028bf9036fef11725243a2b94694a14e6a"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v2_0_Chronological_SelectedPolicy.csv",
+      "bytes": 1004,
+      "sha256": "06f88785af6ae498690d8deac8e52cfc420e1d93378f1c0eccc0291abc6987d6"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v2_0_MCS_BLER_Curves.csv",
+      "bytes": 1164770,
+      "sha256": "e7965fe69643c44e376e4210c404da890bb48319d52d0686d465c7bdab4d61dc"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v2_0_MonteCarlo_Channel_Sensitivity.csv",
+      "bytes": 3351,
+      "sha256": "b1549ba2cb5e821d50ee96972d834557bd8526ee9c63c65269bcc3f70e1a1806"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Hybrid_v2_0_Q1_Config.mat",
+      "bytes": 7024,
+      "sha256": "09e5675da3f19592cc400ad9a5c9b2dd9af414abf8b172b19284d572b8211ec0"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Iraqi_Hourly_FSO_RF_CommonObserved_2021_2024.csv",
+      "bytes": 16566525,
+      "sha256": "9574ef9506e07d9c379c7575a18fc12c745096d8d050dda0575485c498598600"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R10_ERA5_vs_Iraqi_Gauge_Validation.csv",
+      "bytes": 1069,
+      "sha256": "b575b9c67b5eec377c0a7df51e984c252badba697f1867dd44a5520d4b4ecf9f"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R11_Visibility_UpperLimit_Sensitivity_5km_Dynamic_Eligible.csv",
+      "bytes": 391,
+      "sha256": "7a097fc8620a2174fd349b3d6cb04eff03767643389515d7bc5641b698cce948"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R12_RF_AddedLoss_Sensitivity_5km_Dynamic_Eligible.csv",
+      "bytes": 510,
+      "sha256": "232c2d7b0b0872005c74d96324d507b5354609bbdee9b46c4a22b1dcd2c3e815"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R1_Data_Coverage_and_Dynamic_Eligibility.csv",
+      "bytes": 329,
+      "sha256": "6e070bd7d9d3475d5ae1d13d7dbc645757b72d7c7f5b53348451bc4110c61339"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R2_Prespecified_Controller_Distance_Summary.csv",
+      "bytes": 495,
+      "sha256": "a0af0f3c85fe071cc322afbec8539faf81ff8dde67bebd8e83802468b50a990d"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R3_Policy_Benchmark_at_1_and_5_km.csv",
+      "bytes": 755,
+      "sha256": "3f38354a8827304d23b06a01fe8348e3b122204cfc4d2b4a12bd7e7344c76fb2"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R4_Hysteresis_Tradeoff_Eligible_Sites.csv",
+      "bytes": 1050,
+      "sha256": "6e0a31e32089e08b71d12e5427c6a227a86ef27d56a10c7d790a5fde832e8afa"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R5_Selected_RF_MCS_by_Distance.csv",
+      "bytes": 427,
+      "sha256": "4713a0aae04e955322ebae55e8f2e4400aceed8a1b3d0c01d710375c2eca7496"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R6_Switching_Sensitivity_Envelope_Eligible_Sites.csv",
+      "bytes": 1274,
+      "sha256": "5a24b22791d2034b3a3ee510486a75944b1db5694dcf810c4e9793e2ee7a8a39"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R7_Station_Metadata.csv",
+      "bytes": 1226,
+      "sha256": "7b95ff95f988ac237fdd37a024b247633632562c22ca91c2045643f380938165"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R8_FSO_AddedLoss_Sensitivity_5km_Dynamic_Eligible.csv",
+      "bytes": 565,
+      "sha256": "ccaa0ad391b587b3d13d3e7b02628aba6fef69f12e83aec7ebe33da6fba812c5"
+    },
+    {
+      "path": "03_Results/Core_2021_2024/Table_R9_Annual_Robustness_5km_0_and_10dB.csv",
+      "bytes": 2020,
+      "sha256": "00bfa1bf4a9f82289198f12621e6292be1453939dc892f6f4f051d4435e3cf29"
+    },
+    {
+      "path": "03_Results/Holdout_2024_Reproduction/VERIFY_2024_Headline_Comparison.csv",
+      "bytes": 336,
+      "sha256": "b22cb8f9c27ecb93d24e874db08dccf45cb532729b66f0c65915477332a62c1e"
+    },
+    {
+      "path": "03_Results/Holdout_2024_Reproduction/VERIFY_2024_Recomputed.csv",
+      "bytes": 700,
+      "sha256": "f8f93ee3f4b715e9b455875ec80964a9337688d6cdcddd7faf08102e8694491f"
+    },
+    {
+      "path": "03_Results/Holdout_2024_Reproduction/VERIFY_2024_Reference_Checks.csv",
+      "bytes": 1403,
+      "sha256": "40a1c0e6476bd95ebb3f22e39ca03ca4a87ed12051ac58d97e5cae3358e773ab"
+    },
+    {
+      "path": "03_Results/Holdout_2024_Reproduction/VERIFY_2024_Report.txt",
+      "bytes": 1185,
+      "sha256": "c2f38242aafa26945b2c937692bb6fd890290ee5a40ea27d7f7e5bd2b6ec3ec7"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Physical_State/Hybrid_2025_Holdout_CommonHourly.csv",
+      "bytes": 3840321,
+      "sha256": "ad5184be0d9294a9110caac78c173ebb1d6485f73be3bf2acd19561b51207924"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Physical_State/Hybrid_2025_Holdout_Controller_Events.csv",
+      "bytes": 138744,
+      "sha256": "75ff10d846da546f00db0fa015199aff6c11932c1e06ae4c576d6dff6661bdf5"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Physical_State/Hybrid_2025_Holdout_Coverage_Audit.csv",
+      "bytes": 681,
+      "sha256": "21241288292dc2d6093c5ba0dcb83f3ef7847b8728689caa8efc407562e70e66"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Physical_State/Hybrid_2025_Holdout_MultiDistance_State.csv",
+      "bytes": 33805402,
+      "sha256": "9dc4989ac6b0478bbf568d2a9f3d571a055c1825d2bd7cc1408b44d0bc90836e"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Physical_State/Hybrid_2025_Holdout_Run_Config.mat",
+      "bytes": 4918,
+      "sha256": "c9ed00197363331b93738e872b4a436d33e3db2d2cc8a3909f2a67942d469365"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Physical_State/Hybrid_2025_Holdout_Summary.csv",
+      "bytes": 4085,
+      "sha256": "547adad26075013fb8d6e97724153eaad5b8e8a7f76a5d0afbf2b314fe3b9b8e"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Physical_State/Hybrid_2025_vs_2021_2024_Comparison.csv",
+      "bytes": 7265,
+      "sha256": "3b91a8e64fefc24a5ece22f3a9808107b6aab7381c749189421f62882e6876eb"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Policy/Hybrid_2025_Policy_Holdout_Comparison.csv",
+      "bytes": 2123,
+      "sha256": "b6d5d3bc19fb018e5538d1e892cdbc0f6822bd0fc36116a47de0eb7bba81fed7"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Policy/Hybrid_2025_Policy_Holdout_Config.mat",
+      "bytes": 1717,
+      "sha256": "fe19c8231aa932219265421fe50503bb19dbda9d6160481bf13778fd06d06407"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Policy/Hybrid_2025_Policy_Holdout_Controller_Events.csv",
+      "bytes": 54337,
+      "sha256": "c5190e57b99b802bb4497b99d07b7cca8a1e2c857a6e040158f0e3e531017eab"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Policy/Hybrid_2025_Policy_Holdout_Controller_State.csv",
+      "bytes": 5394495,
+      "sha256": "7164fc9eeab6d8cf28a99dba1fbad04ddfefdc61da359f123beacdeb1f0e8fce"
+    },
+    {
+      "path": "03_Results/Holdout_2025_Policy/Hybrid_2025_Policy_Holdout_Summary.csv",
+      "bytes": 3095,
+      "sha256": "b67dfa09d71d5198bb099022cbd818bfd27328b6ea7d03ae2f25dee9a152e621"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Delayed_Input_Holdout_Replay.csv",
+      "bytes": 1732,
+      "sha256": "f5e9d14059e0114afb3550f6bb74af10c724a2feaccf3e04156370909e248538"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Figure_Annual_PHYGoodput.png",
+      "bytes": 101599,
+      "sha256": "361e379e607ab5a76e213a4262dae201baf2aefe1e98987494b9cdc4a1d40963"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Figure_Annual_PacketOutage.png",
+      "bytes": 82050,
+      "sha256": "a676d4eecce7f3d3ced548d796b10ee8812587a1ff95f19bd32415c85ab51d26"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Figure_Annual_RFResidence.png",
+      "bytes": 72582,
+      "sha256": "f74701038a84de54f058219b651bb90b62fa77f21eb10266bd87d32b29e8788c"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Figure_Annual_SwitchRate.png",
+      "bytes": 84847,
+      "sha256": "2fb95df98d6930eb6f55747ce8729af841a9da2696e3465b015eea0690223198"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Holdout_WeeklyBlock_Bootstrap.csv",
+      "bytes": 2161,
+      "sha256": "7cbc31dede8a282ffb106d2a1feb48b2f543657687b160517b3f282ac0c66a80"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Policy_Endpoint_Holdout_Comparison.csv",
+      "bytes": 1771,
+      "sha256": "f5cc79d2b9557bc83dfd4cbae9ba5c070598620beaf110b6b212e683a152eb90"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/README_RESULTS.txt",
+      "bytes": 4557,
+      "sha256": "97126f43e3bc878a151a1f90b870ce2d790056b28078f27152cea1b61c4a38cf"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Severe_Channel_OneFactor_Ablation.csv",
+      "bytes": 2079,
+      "sha256": "df737679376671f77f53df3a9b8cec768fe283a9ad5b0ad350efce6b49177c74"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_2024_Reproduction_Check.csv",
+      "bytes": 1361,
+      "sha256": "0b49821afee38036c43b9b85dd9400555b7c5586483b4fe7e440cede825887ad"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_AllDistances_ByYear.csv",
+      "bytes": 5201,
+      "sha256": "58c1088d004814a8db00128253fc3bea198936c1524965d0850a58e136e64a19"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_Annual_5km_Baghdad_Basrah.csv",
+      "bytes": 1378,
+      "sha256": "a1c319e09ae4ba32fd7ddf55f294cf1fbc002f242ab1fe83b0d13b2f4b3c77e1"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_Annual_BySite_5km.csv",
+      "bytes": 2412,
+      "sha256": "f57c182f2b1a509b36a802c5105f73c582a489850de7c52fa4e3b2b067411f69"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_Data_Audit.csv",
+      "bytes": 618,
+      "sha256": "750f19bd5b478b8ab36014309c4120a0ff49a3330c7cbf7a332aa71530d058e1"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_Holdout_Policy_Comparison_2024_2025.csv",
+      "bytes": 1185,
+      "sha256": "39a9e794a88017066611ae2f0ef6bd31e79b86417e8d3bb20926f6a7adbb2af4"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_Holdout_Selected_vs_Original_Deltas.csv",
+      "bytes": 1036,
+      "sha256": "c2dbe3478c569122c136eb26f966b5209e1ee4a2076307cfaaccd38fb84c615e"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_Period_Summary.csv",
+      "bytes": 1265,
+      "sha256": "67ce3ac7ad34ab19c8278a588597e972e5ac4d8425fc3927599204e67387009c"
+    },
+    {
+      "path": "03_Results/Unified_2021_2025/Unified_Run_Config.mat",
+      "bytes": 1403,
+      "sha256": "d2cb1755ff92bbf975e51963f9455511f1c7001888355919c931afd38ba4a992"
+    },
+    {
+      "path": "04_Verification/AUDIT_EFFECTIVE_AVAILABILITY.md",
+      "bytes": 3173,
+      "sha256": "be7a3b4d1d25353c199652658421e2d01a5ccf56cc0809eb01ec76f902a7e2b2"
+    },
+    {
+      "path": "04_Verification/audit_effective_availability.py",
+      "bytes": 11361,
+      "sha256": "4aa69b61d577b13fbf9abbce091a34f9bf7ded7405e790c91c1d81b9e6bcb5d0"
+    },
+    {
+      "path": "04_Verification/effective_availability_audit.json",
+      "bytes": 34988,
+      "sha256": "f00783496473dc7cdb4758d99f76e62075fe1b09693017c4fe66807ced015dd2"
+    },
+    {
+      "path": "ANALYSIS_PARTITIONS.json",
+      "bytes": 1758,
+      "sha256": "266acd978f0d4cfc426f5d499967fbd3ba0d6293e65cbd407f07c0b28b9f40fa"
+    },
+    {
+      "path": "ARCHIVAL_PLAN.md",
+      "bytes": 1387,
+      "sha256": "852ce047a3ba2ffea064abff2cafedb3f27d505c3a3f473d97544dceedbe2808"
+    },
+    {
+      "path": "AUTHOR_ACTIONS_BEFORE_PUBLICATION.md",
+      "bytes": 1760,
+      "sha256": "ec6e5c1a4c89898cd60848c9f6892653f4805dc519f1649c85825a7103f3162d"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 457,
+      "sha256": "aa0dce337d15860a7941360ad03b994b932881bca64a2254a4408067403f694a"
+    },
+    {
+      "path": "MANUSCRIPT_SCOPE_NOTE.txt",
+      "bytes": 2471,
+      "sha256": "0b9c72c4be5ca0b0ecc534cce90f5fa442c9cfe20f906be78258d73a1e3fc4e8"
+    },
+    {
+      "path": "PROCESSING_CONFIGURATION.json",
+      "bytes": 5106,
+      "sha256": "f37589354e2ae327c61d79190b287d7003b56fc5364f62d2a888b53c500babe8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7504,
+      "sha256": "cadba88a7a3716b91d999fdf966bfb981a5d23eb6949bb21f1d5bd1f4f92c275"
+    },
+    {
+      "path": "RUN_ALL_HYBRID_FSO_RF_2021_2025.m",
+      "bytes": 4319,
+      "sha256": "830f556a5caaded05ca5092fe8e7a4e370d8d172545d5251524d80551fd5ccdf"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.md",
+      "bytes": 6893,
+      "sha256": "0664b2466e5623dfb9243f5b2904813eb6062ecb49e2f06f0b629aafc33ba603"
+    },
+    {
+      "path": "TERMINOLOGY_NOTE.txt",
+      "bytes": 1055,
+      "sha256": "eaa8f9d64c7ee2797e52378b26cea2248af413552e826b4c8ff01e9196457943"
+    },
+    {
+      "path": "verify_release.py",
+      "bytes": 823,
+      "sha256": "80a9f9411f3200c3593751cd7e932ceaa4ead9c5a9f4adf1d6268d00c6fbb668"
+    }
+  ]
+}
