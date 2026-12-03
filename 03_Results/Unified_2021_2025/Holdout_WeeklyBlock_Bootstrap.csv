@@ -1,0 +1,15 @@
+Year,BlockLength_hours,BootstrapReplicates,Metric,Estimate,CI025,CI975,Scope
+2024,168,2000,Selected_RFResidence_pct,0.701347807526,0.34095376135,1.12631196825,calendar-week cluster bootstrap of observed holdout contributions
+2024,168,2000,Selected_SwitchesPer1000,3.1092110377,1.54711212737,4.89453424013,calendar-week cluster bootstrap of observed holdout contributions
+2024,168,2000,Reference_SwitchesPer1000,4.08083948698,2.20445750199,6.19627184224,calendar-week cluster bootstrap of observed holdout contributions
+2024,168,2000,SwitchReduction_pct,23.8095238095,11.1111111111,39.3939393939,calendar-week cluster bootstrap of observed holdout contributions
+2024,168,2000,Selected_PHYGoodput_Mbps,995.4837979,992.744131417,997.805083844,calendar-week cluster bootstrap of observed holdout contributions
+2024,168,2000,GoodputGain_pct,0.142104951109,0.0705611190286,0.227669989961,calendar-week cluster bootstrap of observed holdout contributions
+2024,168,2000,Selected_MeanPacketOutageProbability,3.50414179518e-07,1.64472538039e-07,5.69324676471e-07,calendar-week cluster bootstrap of observed holdout contributions
+2025,168,2000,Selected_RFResidence_pct,1.85361783288,0.968272576907,2.90342820761,calendar-week cluster bootstrap of observed holdout contributions
+2025,168,2000,Selected_SwitchesPer1000,7.76141294384,5.12372175633,10.8658206979,calendar-week cluster bootstrap of observed holdout contributions
+2025,168,2000,Reference_SwitchesPer1000,9.53370408849,6.33677442518,13.18264327,calendar-week cluster bootstrap of observed holdout contributions
+2025,168,2000,SwitchReduction_pct,18.5897435897,11.0292670218,26.9230769231,calendar-week cluster bootstrap of observed holdout contributions
+2025,168,2000,Selected_PHYGoodput_Mbps,988.059184219,981.302238441,993.747597743,calendar-week cluster bootstrap of observed holdout contributions
+2025,168,2000,GoodputGain_pct,0.320156210125,0.195938941918,0.459901629438,calendar-week cluster bootstrap of observed holdout contributions
+2025,168,2000,Selected_MeanPacketOutageProbability,9.12313407963e-07,4.77670701824e-07,1.43780803663e-06,calendar-week cluster bootstrap of observed holdout contributions

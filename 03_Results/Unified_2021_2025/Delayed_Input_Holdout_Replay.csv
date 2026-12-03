@@ -1,0 +1,9 @@
+Year,InputDelay_hours,WarmupRowsExcluded,ObservedRows,PhysicalOutageHours,PhysicalAvailability_pct,RFResidence_pct,SwitchesPer1000,MeanPHYGoodput_Mbps,MeanPacketOutageProbability,EffectivePacketAvailability_pct,Interpretation
+2024,0,0,16397,0,100,0.701347807526,3.1092110377,995.4837979,3.50414179518e-07,99.9999649586,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
+2024,1,959,15438,22,99.8574944941,0.719005052468,3.2816025159,993.763017523,0.00168864510656,99.8311354893,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
+2024,2,1770,14627,33,99.774389827,0.731523894168,3.44357557931,992.73419419,0.00270099306964,99.729900693,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
+2024,3,2458,13939,38,99.7273836,0.753282157974,3.53383458647,991.974162297,0.00330962406645,99.6690375934,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
+2025,0,0,16778,0,100,1.85361783288,7.76141294384,988.059184219,9.12313407963e-07,99.9999087687,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
+2025,1,415,16363,52,99.6822098637,1.87618407383,7.74806298425,984.258475177,0.00382454404486,99.6175455955,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
+2025,2,774,16004,82,99.487628093,1.89952511872,7.850395711,981.935159153,0.00603878716675,99.3961212833,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
+2025,3,1110,15668,100,99.3617564463,1.9274955323,7.95150883139,980.196919976,0.00762837138093,99.2371628619,decision uses lagged FSO/RF state; service is evaluated on the contemporaneous state
