@@ -1,0 +1,1167 @@
+{
+  "passed": true,
+  "tolerance_percentage_points": 1e-09,
+  "numeric_checks": [
+    {
+      "check": "2024 holdout row 1: Aeff = 100(1-mean P)",
+      "actual": 99.9999484363158,
+      "expected": 99.99994843631579,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2024 holdout row 2: Aeff = 100(1-mean P)",
+      "actual": 99.9999832628487,
+      "expected": 99.99998326284873,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2024 holdout row 3: Aeff = 100(1-mean P)",
+      "actual": 99.999964958582,
+      "expected": 99.99996495858205,
+      "absolute_error": 5.684341886080802e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2024 holdout row 4: Aeff = 100(1-mean P)",
+      "actual": 99.9999361885974,
+      "expected": 99.99993618859743,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2024 holdout row 5: Aeff = 100(1-mean P)",
+      "actual": 99.9999741403497,
+      "expected": 99.99997414034975,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2024 holdout row 6: Aeff = 100(1-mean P)",
+      "actual": 99.9999541935179,
+      "expected": 99.99995419351792,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2025 holdout row 1: Aeff = 100(1-mean P)",
+      "actual": 99.9998936517944,
+      "expected": 99.99989365179442,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2025 holdout row 2: Aeff = 100(1-mean P)",
+      "actual": 99.9999243949165,
+      "expected": 99.99992439491652,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2025 holdout row 3: Aeff = 100(1-mean P)",
+      "actual": 99.9999087686592,
+      "expected": 99.99990876865921,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2025 holdout row 4: Aeff = 100(1-mean P)",
+      "actual": 99.9998655904235,
+      "expected": 99.99986559042352,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2025 holdout row 5: Aeff = 100(1-mean P)",
+      "actual": 99.9999037738474,
+      "expected": 99.99990377384745,
+      "absolute_error": 5.684341886080802e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2025 holdout row 6: Aeff = 100(1-mean P)",
+      "actual": 99.9998843657989,
+      "expected": 99.99988436579886,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 1: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 2: Aeff = 100(1-mean P)",
+      "actual": 99.9999999993532,
+      "expected": 99.99999999935321,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 3: Aeff = 100(1-mean P)",
+      "actual": 99.9999323338698,
+      "expected": 99.99993233386981,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 4: Aeff = 100(1-mean P)",
+      "actual": 99.999942873849,
+      "expected": 99.99994287384901,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 5: Aeff = 100(1-mean P)",
+      "actual": 99.9998632844597,
+      "expected": 99.99986328445966,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 6: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 7: Aeff = 100(1-mean P)",
+      "actual": 99.9999999996866,
+      "expected": 99.99999999968655,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 8: Aeff = 100(1-mean P)",
+      "actual": 99.9999678868865,
+      "expected": 99.99996788688645,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 9: Aeff = 100(1-mean P)",
+      "actual": 99.9999718013553,
+      "expected": 99.99997180135531,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 10: Aeff = 100(1-mean P)",
+      "actual": 99.9999097152379,
+      "expected": 99.99990971523788,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 11: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 12: Aeff = 100(1-mean P)",
+      "actual": 99.99999999949,
+      "expected": 99.99999999949002,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 13: Aeff = 100(1-mean P)",
+      "actual": 99.9999561532974,
+      "expected": 99.99995615329745,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 14: Aeff = 100(1-mean P)",
+      "actual": 99.9999646940879,
+      "expected": 99.99996469408785,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 15: Aeff = 100(1-mean P)",
+      "actual": 99.9999265732197,
+      "expected": 99.99992657321968,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 16: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 17: Aeff = 100(1-mean P)",
+      "actual": 99.9999999998001,
+      "expected": 99.9999999998001,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 18: Aeff = 100(1-mean P)",
+      "actual": 99.9999850909762,
+      "expected": 99.99998509097621,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 19: Aeff = 100(1-mean P)",
+      "actual": 99.9999906491451,
+      "expected": 99.99999064914513,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 20: Aeff = 100(1-mean P)",
+      "actual": 99.9999867125924,
+      "expected": 99.99998671259243,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 21: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 22: Aeff = 100(1-mean P)",
+      "actual": 99.9999999995272,
+      "expected": 99.99999999952725,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 23: Aeff = 100(1-mean P)",
+      "actual": 99.9999524323257,
+      "expected": 99.99995243232573,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 24: Aeff = 100(1-mean P)",
+      "actual": 99.9999598932236,
+      "expected": 99.99995989322356,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 25: Aeff = 100(1-mean P)",
+      "actual": 99.9998976207945,
+      "expected": 99.99989762079444,
+      "absolute_error": 5.684341886080802e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 26: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 27: Aeff = 100(1-mean P)",
+      "actual": 99.9999999999983,
+      "expected": 99.99999999999832,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 28: Aeff = 100(1-mean P)",
+      "actual": 99.9999452009028,
+      "expected": 99.99994520090277,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 29: Aeff = 100(1-mean P)",
+      "actual": 99.9999636977801,
+      "expected": 99.99996369778012,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 30: Aeff = 100(1-mean P)",
+      "actual": 99.9998906970479,
+      "expected": 99.99989069704792,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 31: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 32: Aeff = 100(1-mean P)",
+      "actual": 99.9999999999992,
+      "expected": 99.99999999999919,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 33: Aeff = 100(1-mean P)",
+      "actual": 99.9999740353983,
+      "expected": 99.99997403539831,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 34: Aeff = 100(1-mean P)",
+      "actual": 99.9999817058972,
+      "expected": 99.99998170589718,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 35: Aeff = 100(1-mean P)",
+      "actual": 99.9999280614452,
+      "expected": 99.99992806144525,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 36: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 37: Aeff = 100(1-mean P)",
+      "actual": 99.9999999999987,
+      "expected": 99.99999999999868,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 38: Aeff = 100(1-mean P)",
+      "actual": 99.9999642537472,
+      "expected": 99.99996425374718,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 39: Aeff = 100(1-mean P)",
+      "actual": 99.9999769598811,
+      "expected": 99.99997695988114,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 40: Aeff = 100(1-mean P)",
+      "actual": 99.999940707573,
+      "expected": 99.99994070757295,
+      "absolute_error": 5.684341886080802e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 41: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 42: Aeff = 100(1-mean P)",
+      "actual": 99.9999999999995,
+      "expected": 99.99999999999947,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 43: Aeff = 100(1-mean P)",
+      "actual": 99.9999877831173,
+      "expected": 99.99998778311726,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 44: Aeff = 100(1-mean P)",
+      "actual": 99.999993949514,
+      "expected": 99.99999394951399,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 45: Aeff = 100(1-mean P)",
+      "actual": 99.9999894237834,
+      "expected": 99.99998942378343,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 46: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 47: Aeff = 100(1-mean P)",
+      "actual": 99.9999999999988,
+      "expected": 99.99999999999878,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 48: Aeff = 100(1-mean P)",
+      "actual": 99.99996145277,
+      "expected": 99.99996145277001,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 49: Aeff = 100(1-mean P)",
+      "actual": 99.9999742903531,
+      "expected": 99.99997429035312,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 50: Aeff = 100(1-mean P)",
+      "actual": 99.9999181686379,
+      "expected": 99.99991816863795,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 51: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 52: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 53: Aeff = 100(1-mean P)",
+      "actual": 99.9999556663085,
+      "expected": 99.99995566630848,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 54: Aeff = 100(1-mean P)",
+      "actual": 99.9999770095702,
+      "expected": 99.99997700957017,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 55: Aeff = 100(1-mean P)",
+      "actual": 99.9999125607184,
+      "expected": 99.99991256071837,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 56: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 57: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 58: Aeff = 100(1-mean P)",
+      "actual": 99.9999790009908,
+      "expected": 99.99997900099076,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 59: Aeff = 100(1-mean P)",
+      "actual": 99.9999880596336,
+      "expected": 99.99998805963355,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 60: Aeff = 100(1-mean P)",
+      "actual": 99.9999425614363,
+      "expected": 99.99994256143627,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 61: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 62: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 63: Aeff = 100(1-mean P)",
+      "actual": 99.999970847742,
+      "expected": 99.99997084774198,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 64: Aeff = 100(1-mean P)",
+      "actual": 99.9999849330986,
+      "expected": 99.9999849330986,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 65: Aeff = 100(1-mean P)",
+      "actual": 99.9999518076949,
+      "expected": 99.99995180769488,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 66: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 67: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 68: Aeff = 100(1-mean P)",
+      "actual": 99.9999899883737,
+      "expected": 99.99998998837371,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 69: Aeff = 100(1-mean P)",
+      "actual": 99.9999960888152,
+      "expected": 99.99999608881524,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 70: Aeff = 100(1-mean P)",
+      "actual": 99.9999915574376,
+      "expected": 99.9999915574376,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 71: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 72: Aeff = 100(1-mean P)",
+      "actual": 100.0,
+      "expected": 100.0,
+      "absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 73: Aeff = 100(1-mean P)",
+      "actual": 99.9999687783021,
+      "expected": 99.99996877830208,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 74: Aeff = 100(1-mean P)",
+      "actual": 99.9999835208098,
+      "expected": 99.99998352080983,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Core BLER sensitivity row 75: Aeff = 100(1-mean P)",
+      "actual": 99.9999344841135,
+      "expected": 99.99993448411354,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo row 1: Aeff = 100(1-mean P)",
+      "actual": 99.9841271494241,
+      "expected": 99.98412714942408,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo row 2: Aeff = 100(1-mean P)",
+      "actual": 99.9274982371012,
+      "expected": 99.92749823710122,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo row 3: Aeff = 100(1-mean P)",
+      "actual": 99.8672386063627,
+      "expected": 99.86723860636276,
+      "absolute_error": 5.684341886080802e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation row 1: Aeff = 100(1-mean P)",
+      "actual": 99.9999649586,
+      "expected": 99.99996495858205,
+      "absolute_error": 1.794830950530013e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation row 2: Aeff = 100(1-mean P)",
+      "actual": 99.9998833477,
+      "expected": 99.99988334768673,
+      "absolute_error": 1.3272938303998671e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation row 3: Aeff = 100(1-mean P)",
+      "actual": 99.9999634279,
+      "expected": 99.99996342789534,
+      "absolute_error": 4.661160346586257e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation row 4: Aeff = 100(1-mean P)",
+      "actual": 99.8752230176,
+      "expected": 99.875223017582,
+      "absolute_error": 1.800515292416094e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation row 5: Aeff = 100(1-mean P)",
+      "actual": 99.8672962753,
+      "expected": 99.867296275309,
+      "absolute_error": 8.995471034722868e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "2024 SELECTED_ON_2021_2023: pooled row count",
+      "actual": 16397.0,
+      "expected": 16397.0,
+      "absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "2024 SELECTED_ON_2021_2023: row-weighted packet-outage mean",
+      "actual": 3.50414179518287e-07,
+      "expected": 3.5041417951828754e-07,
+      "absolute_error": 5.293955920339377e-22,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "check": "2024 FROZEN_V1_6_1: pooled row count",
+      "actual": 16397.0,
+      "expected": 16397.0,
+      "absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "2024 FROZEN_V1_6_1: row-weighted packet-outage mean",
+      "actual": 4.58064820794334e-07,
+      "expected": 4.5806482079433434e-07,
+      "absolute_error": 3.1763735522036263e-22,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "check": "2025 SELECTED_ON_2021_2023: pooled row count",
+      "actual": 16778.0,
+      "expected": 16778.0,
+      "absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "2025 SELECTED_ON_2021_2023: row-weighted packet-outage mean",
+      "actual": 9.12313407962835e-07,
+      "expected": 9.12313407962837e-07,
+      "absolute_error": 2.0117032497289633e-21,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "check": "2025 ORIGINAL_PRESPECIFIED: pooled row count",
+      "actual": 16778.0,
+      "expected": 16778.0,
+      "absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "2025 ORIGINAL_PRESPECIFIED: row-weighted packet-outage mean",
+      "actual": 1.15634201140095e-06,
+      "expected": 1.1563420114009476e-06,
+      "absolute_error": 2.329340604949326e-21,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "check": "2025 row-wise probability versus BLER^4 (max error)",
+      "actual": 5.544338859547748e-17,
+      "expected": 0.0,
+      "absolute_error": 5.544338859547748e-17,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "check": "2025 SELECTED_ON_2021_2023: row-probability count",
+      "actual": 16778.0,
+      "expected": 16778.0,
+      "absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "2025 SELECTED_ON_2021_2023: direct row-wise packet-outage mean",
+      "actual": 9.12313407962835e-07,
+      "expected": 9.12313407962835e-07,
+      "absolute_error": 0.0,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "check": "2025 ORIGINAL_PRESPECIFIED: row-probability count",
+      "actual": 16778.0,
+      "expected": 16778.0,
+      "absolute_error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "check": "2025 ORIGINAL_PRESPECIFIED: direct row-wise packet-outage mean",
+      "actual": 1.1563420114009467e-06,
+      "expected": 1.15634201140095e-06,
+      "absolute_error": 3.1763735522036263e-21,
+      "tolerance": 1e-15,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Weak: lower Aeff percentile",
+      "actual": 99.9636075375091,
+      "expected": 99.96360753750913,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Weak: upper Aeff percentile",
+      "actual": 99.9999833259921,
+      "expected": 99.99998332599208,
+      "absolute_error": 2.842170943040401e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Moderate: lower Aeff percentile",
+      "actual": 99.8900191335577,
+      "expected": 99.89001913355769,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Moderate: upper Aeff percentile",
+      "actual": 99.9633921526164,
+      "expected": 99.96339215261638,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Severe: lower Aeff percentile",
+      "actual": 99.8175756586622,
+      "expected": 99.81757565866224,
+      "absolute_error": 4.263256414560601e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Severe: upper Aeff percentile",
+      "actual": 99.9145839113985,
+      "expected": 99.91458391139848,
+      "absolute_error": 1.4210854715202004e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation NOMINAL: lower Aeff percentile",
+      "actual": 99.9999649586,
+      "expected": 99.99996495858205,
+      "absolute_error": 1.794830950530013e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation NOMINAL: upper Aeff percentile",
+      "actual": 99.9999649586,
+      "expected": 99.99996495858205,
+      "absolute_error": 1.794830950530013e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation TURBULENCE_ONLY: lower Aeff percentile",
+      "actual": 99.9999479168,
+      "expected": 99.99994791681678,
+      "absolute_error": 1.6783019418653566e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation TURBULENCE_ONLY: upper Aeff percentile",
+      "actual": 99.9999573353,
+      "expected": 99.99995733528183,
+      "absolute_error": 1.816147232602816e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation POINTING_ONLY: lower Aeff percentile",
+      "actual": 99.9999615977,
+      "expected": 99.9999615977113,
+      "absolute_error": 1.1311840353300795e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation POINTING_ONLY: upper Aeff percentile",
+      "actual": 99.9999646498,
+      "expected": 99.9999646497545,
+      "absolute_error": 4.5503156798076816e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation RF_RICIAN_ONLY: lower Aeff percentile",
+      "actual": 99.8282369761,
+      "expected": 99.828236976086,
+      "absolute_error": 1.3997691894473974e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation RF_RICIAN_ONLY: upper Aeff percentile",
+      "actual": 99.9224429657,
+      "expected": 99.9224429657451,
+      "absolute_error": 4.510525286605116e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation JOINT_SEVERE: lower Aeff percentile",
+      "actual": 99.8182099228,
+      "expected": 99.81820992279,
+      "absolute_error": 9.990230864787009e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "check": "One-factor ablation JOINT_SEVERE: upper Aeff percentile",
+      "actual": 99.9145712493,
+      "expected": 99.9145712492919,
+      "absolute_error": 8.100187187665142e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    }
+  ],
+  "table_cells": [
+    {
+      "table": 15,
+      "row": "Original prespecified policy",
+      "mean_packet_outage": "4.58064820794334e-07",
+      "calculated_availability": "99.999954193517920566600",
+      "expected_display": "99.99995",
+      "manuscript_display": "99.99995",
+      "passed": true
+    },
+    {
+      "table": 15,
+      "row": "Selected on 2021--2023",
+      "mean_packet_outage": "3.50414179518287e-07",
+      "calculated_availability": "99.999964958582048171300",
+      "expected_display": "99.99996",
+      "manuscript_display": "99.99996",
+      "passed": true
+    },
+    {
+      "table": 16,
+      "row": "Original prespecified policy",
+      "mean_packet_outage": "1.15634201140095e-06",
+      "calculated_availability": "99.99988436579885990500",
+      "expected_display": "99.99988",
+      "manuscript_display": "99.99988",
+      "passed": true
+    },
+    {
+      "table": 16,
+      "row": "Selected on 2021--2023",
+      "mean_packet_outage": "9.12313407962835e-07",
+      "calculated_availability": "99.999908768659203716500",
+      "expected_display": "99.99991",
+      "manuscript_display": "99.99991",
+      "passed": true
+    },
+    {
+      "table": 21,
+      "row": "0.5",
+      "mean_packet_outage": "0",
+      "calculated_availability": "100",
+      "expected_display": "100.00000",
+      "manuscript_display": "100.00000",
+      "passed": true
+    },
+    {
+      "table": 21,
+      "row": "1.0",
+      "mean_packet_outage": "1.22437343587354e-14",
+      "calculated_availability": "99.99999999999877562656412646",
+      "expected_display": "100.00000",
+      "manuscript_display": "100.00000",
+      "passed": true
+    },
+    {
+      "table": 21,
+      "row": "2.0",
+      "mean_packet_outage": "3.85472299939442e-07",
+      "calculated_availability": "99.999961452770006055800",
+      "expected_display": "99.99996",
+      "manuscript_display": "99.99996",
+      "passed": true
+    },
+    {
+      "table": 21,
+      "row": "3.0",
+      "mean_packet_outage": "2.57096468774988e-07",
+      "calculated_availability": "99.999974290353122501200",
+      "expected_display": "99.99997",
+      "manuscript_display": "99.99997",
+      "passed": true
+    },
+    {
+      "table": 21,
+      "row": "5.0",
+      "mean_packet_outage": "8.18313620513031e-07",
+      "calculated_availability": "99.999918168637948696900",
+      "expected_display": "99.99992",
+      "manuscript_display": "99.99992",
+      "passed": true
+    },
+    {
+      "table": 22,
+      "row": "Nominal weather state",
+      "mean_packet_outage": "3.50414179518e-07",
+      "calculated_availability": "99.999964958582048200",
+      "expected_display": "99.99996",
+      "manuscript_display": "99.99996",
+      "passed": true
+    },
+    {
+      "table": 22,
+      "row": "Turbulence only",
+      "mean_packet_outage": "1.16652313261e-06",
+      "calculated_availability": "99.99988334768673900",
+      "expected_display": "99.99988",
+      "manuscript_display": "99.99988",
+      "passed": true
+    },
+    {
+      "table": 22,
+      "row": "Pointing jitter only",
+      "mean_packet_outage": "3.65721046659e-07",
+      "calculated_availability": "99.999963427895334100",
+      "expected_display": "99.99996",
+      "manuscript_display": "99.99996",
+      "passed": true
+    },
+    {
+      "table": 22,
+      "row": "Rician RF fading only",
+      "mean_packet_outage": "0.00124776982418",
+      "calculated_availability": "99.87522301758200",
+      "expected_display": "99.87522",
+      "manuscript_display": "99.87522",
+      "passed": true
+    },
+    {
+      "table": 22,
+      "row": "Joint severe",
+      "mean_packet_outage": "0.00132703724691",
+      "calculated_availability": "99.86729627530900",
+      "expected_display": "99.86730",
+      "manuscript_display": "99.86730",
+      "passed": true
+    }
+  ],
+  "text_checks": [
+    {
+      "check": "Monte Carlo Weak mean in text",
+      "expected": "99.9841",
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Moderate mean in text",
+      "expected": "99.9275",
+      "passed": true
+    },
+    {
+      "check": "Monte Carlo Severe mean in text",
+      "expected": "99.8672",
+      "passed": true
+    },
+    {
+      "check": "Severe effective-availability interval in text",
+      "expected": "99.8176--99.9146",
+      "passed": true
+    },
+    {
+      "check": "Core 5-km availability in text (4 decimals)",
+      "expected": "99.9999",
+      "passed": true
+    },
+    {
+      "check": "Joint ablation availability in text (4 decimals)",
+      "expected": "99.8673",
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "Core_2021_2024/Hybrid_v2_0_Chronological_Holdout2024.csv": "d4528adea441b9368294aee3564d68028bf9036fef11725243a2b94694a14e6a",
+    "Holdout_2025_Policy/Hybrid_2025_Policy_Holdout_Summary.csv": "b67dfa09d71d5198bb099022cbd818bfd27328b6ea7d03ae2f25dee9a152e621",
+    "Core_2021_2024/Hybrid_v2_0_BLER_Goodput_Latency.csv": "4bec584f825d64c9a73803cd8d734dc758901dcd69027c29af260b8cd022ca92",
+    "Core_2021_2024/Hybrid_v2_0_MonteCarlo_Channel_Sensitivity.csv": "b1549ba2cb5e821d50ee96972d834557bd8526ee9c63c65269bcc3f70e1a1806",
+    "Unified_2021_2025/Severe_Channel_OneFactor_Ablation.csv": "df737679376671f77f53df3a9b8cec768fe283a9ad5b0ad350efce6b49177c74",
+    "Holdout_2025_Policy/Hybrid_2025_Policy_Holdout_Controller_State.csv": "7164fc9eeab6d8cf28a99dba1fbad04ddfefdc61da359f123beacdeb1f0e8fce"
+  },
+  "scope": "Saved-output arithmetic, aggregation, manuscript rounding and MATLAB source inspection. No MATLAB execution or regeneration of the 500 Monte Carlo realizations."
+}
