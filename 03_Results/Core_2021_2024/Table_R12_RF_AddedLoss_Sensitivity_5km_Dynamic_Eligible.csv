@@ -1,0 +1,4 @@
+﻿AddedRFSystemLoss_dB,Distance_km,ObservedRows,FSO_Only_ObservedAvailability_pct,RF_Only_ObservedAvailability_pct,RF_Backup_Hours,RF_Backup_pct,Hybrid_ObservedAvailability_pct,Hybrid_Outage_Hours,SwitchEvents,MeanSelectedNominalRate_Mbps,MinSelectedNominalRate_Mbps,Dominant_RF_MCS
+0,5.0,63090,98.974481,99.976224,1157,1.833888,100.0,0,385,988.789754,273.05,15
+3,5.0,63090,98.974481,99.793945,1148,1.819623,99.99366,4,386,987.226877,0.0,12
+6,5.0,63090,98.974481,0.0,0,0.0,98.974481,647,338,989.744809,0.0,-1

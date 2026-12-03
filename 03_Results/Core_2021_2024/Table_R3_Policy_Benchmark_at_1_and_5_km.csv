@@ -1,0 +1,11 @@
+﻿Policy,Distance_km,ObservedAvailability_pct,RF_Hours,AnyActionChangeEvents,LinkSwitchEvents,MeanSelectedNominalRate_Mbps
+FSO only,1.0,99.6790887643015,0,136,0,996.790887643015
+RF only + adaptive MCS,1.0,100.0,78838,0,0,740.630000000293
+Instantaneous max-rate,1.0,100.0,253,136,136,999.167652527969
+"Margin-aware, no hysteresis",1.0,100.0,308,153,153,998.986707425353
+Prespecified hysteresis,1.0,100.0,386,124,124,998.730094370735
+FSO only,5.0,99.0398031406175,0,338,0,990.398031406175
+RF only + adaptive MCS,5.0,99.9771683705827,78820,12,0,389.388565793338
+Instantaneous max-rate,5.0,100.0,757,338,338,994.13428473579
+"Margin-aware, no hysteresis",5.0,100.0,1034,484,484,991.982214160688
+Prespecified hysteresis,5.0,100.0,1289,385,385,990.002872726355

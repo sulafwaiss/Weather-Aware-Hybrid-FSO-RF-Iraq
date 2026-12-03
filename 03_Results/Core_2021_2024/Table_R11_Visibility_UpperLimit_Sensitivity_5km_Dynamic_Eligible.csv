@@ -1,0 +1,5 @@
+﻿AssignedClusterVisibility_km,Distance_km,ObservedRows,FSO_Only_ObservedAvailability_pct,RF_Backup_pct,Hybrid_ObservedAvailability_pct,SwitchEvents,MeanSelectedNominalRate_Mbps
+10,5.0,63090,98.974481,1.833888,100.0,385,988.789754
+15,5.0,63090,98.974481,1.833888,100.0,385,988.789754
+20,5.0,63090,98.974481,1.833888,100.0,385,988.789754
+30,5.0,63090,98.974481,1.833888,100.0,385,988.789754

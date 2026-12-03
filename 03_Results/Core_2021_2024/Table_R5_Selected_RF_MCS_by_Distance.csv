@@ -1,0 +1,6 @@
+﻿Distance_km,SelectedRF_Hours,Dominant_MCS,Dominant_Modulation,Dominant_Rate_Mbps,Dominant_Share_pct,QPSK_Selected_Hours,16QAM_Selected_Hours,64QAM_Selected_Hours,256QAM_Selected_Hours
+0.5,232,27,256QAM,740.63,100.0,0,0,0,232
+1.0,386,27,256QAM,740.63,100.0,0,0,0,386
+2.0,573,24,256QAM,657.03,99.12739965095986,0,0,0,573
+3.0,766,20,256QAM,533.2,98.9556135770235,0,0,8,758
+5.0,1289,15,64QAM,390.23,95.96586501163692,0,0,1289,0

@@ -1,0 +1,5 @@
+﻿Site,Rows,StudyExpectedHours,Coverage_pct,Segments,ContiguousTransition_pct,DynamicInferenceEligible
+Baghdad,33840,35064,96.5092402464066,752,97.7806672774018,True
+Basrah,29250,35064,83.4188911704312,4203,85.6336968785258,True
+Mosul,9891,35064,28.2084188911704,9891,0.0,False
+Rutbah,5857,35064,16.7037417294091,5857,0.0,False
