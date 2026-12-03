@@ -1,0 +1,3 @@
+Policy,ExitMargin_dB,ReentryMargin_dB,ReentryConsecutiveHours,ObservedRows,ObservedPhysicalAvailability_pct,ServiceOutageHours,RFResidence_pct,Switches,ContiguousTransitions,SwitchesPer1000ContiguousTransitions,MeanPHYGoodput_Mbps,EffectivePacketAvailability_pct,MeanPacketOutageProbability,MeanConditionalLatency_ms,P95ConditionalLatency_ms,SelectedFSOBelow10dB_Hours
+ORIGINAL_E10_R12_N2,10,12,2,16397,100,0,0.920900164664268,63,15438,4.08083948698018,994.071173545097,99.9999541935179,4.58064820794334e-07,0.0155288095450482,0.012,0
+SELECTED_E6_R8_N2,6,8,2,16397,100,0,0.701347807525767,48,15438,3.10921103769918,995.483797900254,99.999964958582,3.50414179518287e-07,0.0146952075171063,0.012,23

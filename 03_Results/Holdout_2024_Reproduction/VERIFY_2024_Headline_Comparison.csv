@@ -1,0 +1,5 @@
+Metric,Recomputed,ReferenceApprox,AbsoluteDifference
+Switch-rate reduction (%),23.8095238095238,23.81,0.000476190476188521
+PHY-goodput gain (Mbps),1.41262435515716,1.413,0.000375644842836698
+PHY-goodput gain (%),0.142104951109225,0.142,0.000104951109225399
+Mean packet-outage reduction (%),23.5011807039382,23.5,0.00118070393816438

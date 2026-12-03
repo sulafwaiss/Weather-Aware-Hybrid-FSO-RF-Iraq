@@ -1,0 +1,37 @@
+2024 SELECTED-POLICY REPRODUCTION CHECK
+===================================================
+
+Input state: Hybrid_v1_6_1_MultiDistance_State.csv
+Input config: Hybrid_v1_6_1_Controller_Config.mat
+Holdout: Baghdad + Basrah, 2024, 5 km
+Rows: 16397
+
+Selected policy: E6/R8/N2
+Original comparator: E10/R12/N2
+BLER slope: 1.2 per dB
+Packet payload: 1500 bytes
+Max attempts: 4
+
+ORIGINAL_E10_R12_N2
+  RF residence             : 0.920900165 %
+  Switches/1000 contiguous : 4.080839487
+  Mean PHY goodput         : 994.071173545 Mbps
+  Effective availability   : 99.999954194 %
+  Mean packet outage       : 4.58064820794e-07
+  Mean latency             : 0.015528810 ms
+
+SELECTED_E6_R8_N2
+  RF residence             : 0.701347808 %
+  Switches/1000 contiguous : 3.109211038
+  Mean PHY goodput         : 995.483797900 Mbps
+  Effective availability   : 99.999964959 %
+  Mean packet outage       : 3.50414179518e-07
+  Mean latency             : 0.014695208 ms
+
+Headline reproduction:
+  Switch-rate reduction    : 23.809524 %
+  Goodput gain             : 1.412624 Mbps (0.142105 %)
+  Packet-outage reduction  : 23.501181 %
+
+FINAL STATUS: PASS
+All 2024 metrics reproduce the manuscript reference values.
