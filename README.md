@@ -89,9 +89,9 @@ sampling from a fixed MT19937 uniform stream.
 
 
 
-## Terminology synchronization with the revised manuscript
+## Terminology synchronization with the manuscript
 
-The revised manuscript uses **analytical PHY goodput** for the quantity computed as `R\*(1-BLER)` and uses **conditional serialization-and-retry delay proxy** for the quantity that combines packet serialization time with retry-feedback waiting time. The delay proxy is not presented as end-to-end latency because propagation, processing, scheduling, queueing, and higher-layer delays are outside the analytical model.
+The manuscript uses **analytical PHY goodput** for the quantity computed as `R\*(1-BLER)` and uses **conditional serialization-and-retry delay proxy** for the quantity that combines packet serialization time with retry-feedback waiting time. The delay proxy is not presented as end-to-end latency because propagation, processing, scheduling, queueing, and higher-layer delays are outside the analytical model.
 
 For backward compatibility and exact reproduction of the archived numerical outputs, several MATLAB structures, CSV columns, and filenames retain legacy labels such as `ConditionalLatency\_ms` or `BLER\_Goodput\_Latency`. These names refer to the same delay-proxy quantity reported in the revised manuscript; no numerical values, controller decisions, or archived result tables were changed.
 
