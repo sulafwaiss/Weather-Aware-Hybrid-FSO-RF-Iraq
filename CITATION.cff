@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Private publication candidate v1.0.0. Add the actual release URL/tag and commit identifier after post-acceptance public GitHub release."
 version: "1.0.0"
-title: "Weather-Aware Stateful Hybrid FSO/RF Switching with RF MCS Adaptation: A Multi-Site Study Using Synchronized Atmospheric Data from Iraq"
+title: "Weather-aware stateful hybrid FSO/RF switching with RF MCS adaptation using synchronized data from Iraq"
 type: software
 authors:
   - family-names: "Waiss"
